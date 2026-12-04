@@ -1,0 +1,5 @@
+Share of up stock-days: test1 0.510, test2 0.530
+Original method (leaky): t-stat of daily net return vs exposure-matched hold = 21.17
+Same model, honest: t-stat of daily net return vs exposure-matched hold = -1.49
+Honest, price target: t-stat of daily net return vs exposure-matched hold = -3.57
+Honest, return target: t-stat of daily net return vs exposure-matched hold = -6.32
